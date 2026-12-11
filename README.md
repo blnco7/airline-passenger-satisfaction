@@ -79,4 +79,4 @@ Across all **129,880 passengers**, the overall satisfaction rate is **43.45%**, 
 
 ## Workflow Note
 
-All data queries, statistical tests, and Power BI design choices were verified against the dataset outputs, with AI assistance used as a collaborative sounding board for structuring code, troubleshooting Power BI formatting/locale quirks, and drafting documentation.
+The SQL and Python analysis code in this project was written with AI assistance, while the Power BI dashboard layout, visual design, and formatting were built and refined manually.
