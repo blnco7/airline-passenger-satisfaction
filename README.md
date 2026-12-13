@@ -77,6 +77,5 @@ Across all **129,880 passengers**, the overall satisfaction rate is **43.45%**, 
 
 * **Business Intelligence:** Power BI Desktop (Power Query, DAX measures, conditional formatting, interactive cross-filtering)
 
-## Workflow Note
-
-The SQL and Python analysis code in this project was written with AI assistance, while the Power BI dashboard layout, visual design, and formatting were built and refined manually.
+> [!Note]
+> The SQL and Python analysis code in this project was written with AI assistance, the Power BI dashboard layout, visual design, and formatting were built and refined manually, and the project documentation (README.md) was drafted with AI assistance and reviewed/updated manually.
